@@ -1,9 +1,9 @@
 - title: "EmbedTalk: Talking Head Synthesis using Gaussian Embeddings"
   authors: "Arpita Saggar, Jonathan C. Darling, Duygu Sarikaya, David C. Hogg"
-  venue: Preprint
+  venue: Winter Conference on Applications of Computer Vision
   logo: research/embedtalk_overview.png
   tldr: Embeddings to model speech-driven facial deformations for 3DGS-based talking head synthesis
-  year: 2026
+  year: 2027
   btn:
   - name: Project Page
     link: https://arpita2512.github.io/EmbedTalk/
