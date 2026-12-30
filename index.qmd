@@ -14,7 +14,7 @@ about:
   image-width: 18em
   links:
     - text: "{{< fa envelope size=xl >}}"
-      href: "mailto:scasag@leeds.ac.uk"
+      href: "mailto:A.Saggar@leeds.ac.uk"
     - text: "{{< fa brands linkedin size=xl >}}"
       href: https://www.linkedin.com/in/arpitasaggar/
       target: _blank
@@ -40,15 +40,16 @@ listing:
 :::{#profile}
 ### Hello!
 
-I am a PhD student within the [UKRI CDT in AI for Medical Diagnosis and Care](https://ai-medical.leeds.ac.uk/) at the University of Leeds. My doctoral research focuses on using generative AI to create patient simulations for medical training. I am fortunate to be supervised by [Professor David Hogg](https://eps.leeds.ac.uk/staff/84/professor-david-hogg), [Dr Jonathan Darling](https://medicinehealth.leeds.ac.uk/medicine/staff/257/dr-jonathan-darling) and [Professor Vania Dimitrova](https://eps.leeds.ac.uk/staff/184/professor-vania-dimitrova).
+I am a Research Fellow at the University of Leeds, working on the [AIRE (AI assisted earlier Respiratory Evaluation) project](https://sites.google.com/view/aire-project/home) with [Dr Maryam Hafeez](https://eps.leeds.ac.uk/electronic-engineering/staff/14596/dr-maryam-hafeez). My research focusses on building conversational AI agents for clinical history-taking.
 
-Before starting my PhD, I was a [Data Science for Social Good fellow](https://warwick.ac.uk/research/data-science/warwick-data/dssgx/dssgx2022/) at the University of Warwick, where I worked with Save The Children UK and UNICEF to [map child poverty across sub-Saharan Africa](https://www.childatlas.org/blog/mapping-child-poverty). My background is in Computing, and I’ve previously worked on research projects at the intersection of AI and healthcare.
+Previously, I was a PhD student within the [UKRI AI-Medical CDT](https://ai-medical.leeds.ac.uk/). My doctoral research explored the use of generative AI to build multimodal, persona-consistent patient simulations for medical training. I was fortunate to be supervised by [Professor David Hogg](https://eps.leeds.ac.uk/staff/84/professor-david-hogg), [Dr Jonathan Darling](https://medicinehealth.leeds.ac.uk/medicine/staff/257/dr-jonathan-darling), [Dr Duygu Sarikaya](https://eps.leeds.ac.uk/computing/staff/13320/dr-duygu-sarikaya), and [Professor Vania Dimitrova](https://eps.leeds.ac.uk/staff/184/professor-vania-dimitrova). My background is in Computing, and I’ve previously worked on research projects at the intersection of AI and the public sector, with a focus on healthcare applications.
 :::
 
 ### News {#sec-news}
 
 <div class="newslist">
 <ul>
+  <li>[Dec 2026] I passed my PhD viva (subject to minor corrections), and began a new role as a Research Fellow on the <a href="https://sites.google.com/view/aire-project/home" target="_blank">AIRE</a> project</li>
   <li>[Oct 2026] <a href="https://arpita2512.github.io/EmbedTalk/" target="_blank">EmbedTalk</a> has been accepted to the <a href="https://wacv.thecvf.com/" target="_blank">Winter Conference on Applications of Computer Vision (WACV) 2027</a></li>
   <li>[Jul 2026] I received the Runner-up award for Best Presentation at the CS PGR Symposium</li>
   <li>[Jun 2026] I presented a lightning pitch based on my PhD at the <a href="https://www.eventbrite.co.uk/e/hybrid-research-acceleration-tickets-1991352781776" target="_blank">Hybrid Research Acceleration</a> event by Research Computing</li>
